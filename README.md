@@ -1,14 +1,5 @@
-<h1 align="center">Hi 👋, I'm Mustafa</h1>
-<h3 align="center">Software Developer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mustafakucuk&label=Profile%20views&color=0e75b6&style=flat" alt="mustafakucuk" /> </p>
-
-
-- 📫 How to reach me **devmustafakucuk@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/mustafakucuk" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="mustafakucuk" height="30" width="40" /></a>
-<a href="https://instagram.com/devmustafakucuk" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="devmustafakucuk" height="30" width="40" /></a>
-<a href="https://medium.com/@devmustafakucuk" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@devmustafakucuk" height="30" width="40" /></a>
-</p>
+<!-- colophon:start · made with colophon.ayhan.fyi -->
+<picture><source media="(max-width: 600px) and (pointer: coarse) and (prefers-color-scheme: dark)" srcset="colophon/main-phone-dark.ff513a60.svg"><source media="(max-width: 600px) and (pointer: coarse)" srcset="colophon/main-phone-light.6c3cb3a1.svg"><source media="(prefers-color-scheme: dark)" srcset="colophon/main-desk-dark.e7670e40.svg"><img src="colophon/main-desk-light.e48b7301.svg" alt="Mustafa KÜÇÜK. Mustafa Küçük is a software developer working mostly in PHP and JavaScript." width="100%" align="left"></picture>
+<img src="data:null;," width="100%" height="0" align="left" alt="">
+<p><a href="https://x.com/devmustafakucuk"><picture><source media="(max-width: 600px) and (pointer: coarse) and (prefers-color-scheme: dark)" srcset="colophon/link-0-phone-dark.4a0359a3.svg"><source media="(max-width: 600px) and (pointer: coarse)" srcset="colophon/link-0-phone-light.e42c0233.svg"><source media="(prefers-color-scheme: dark)" srcset="colophon/link-0-desk-dark.8ca95963.svg"><img src="colophon/link-0-desk-light.52fac873.svg" alt="X" width="25%"></picture></a><a href="mailto:devmustafakucuk@gmail.com"><picture><source media="(max-width: 600px) and (pointer: coarse) and (prefers-color-scheme: dark)" srcset="colophon/link-1-phone-dark.f21ce63b.svg"><source media="(max-width: 600px) and (pointer: coarse)" srcset="colophon/link-1-phone-light.7c98d12b.svg"><source media="(prefers-color-scheme: dark)" srcset="colophon/link-1-desk-dark.66c4dc73.svg"><img src="colophon/link-1-desk-light.f3647e33.svg" alt="Email" width="25%"></picture></a></p>
+<!-- colophon:end -->
